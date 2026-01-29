@@ -1,0 +1,5 @@
+{
+  "name": "HCT Color Visualizer",
+  "description": "A professional tool for visualizing colors in the HCT (Hue, Chroma, Tone) color space, featuring both interactive 3D and planar 2D views.",
+  "requestFramePermissions": []
+}
